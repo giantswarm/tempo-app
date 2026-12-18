@@ -19,7 +19,7 @@ storage must be ensured for the chart to work.
 - [Configuration](#configuration)
 - [Limitations](#limitations)
 - [Links](#links)
-- [Credit](#credits)
+- [Credit](#credit)
 
 ## Requirements
 
