@@ -2,7 +2,7 @@
 
 [![CircleCI](https://circleci.com/gh/giantswarm/tempo-app.svg?style=shield)](https://circleci.com/gh/giantswarm/tempo-app)
 
-Giant Swarm offers Grafana Tempo as a [managed app](https://docs.giantswarm.io/changes/managed-apps/). This chart provides a distributed tempo setup based on this
+Giant Swarm offers Grafana Tempo as a [managed app](https://docs.giantswarm.io/overview/fleet-management/app-management/). This chart provides a distributed tempo setup based on this
 [upstream chart](https://github.com/grafana/helm-charts/blob/main/charts/tempo-distributed).
 It tunes some options from upstream to make the chart easier to deploy.
 
@@ -19,7 +19,7 @@ storage must be ensured for the chart to work.
 - [Configuration](#configuration)
 - [Limitations](#limitations)
 - [Links](#links)
-- [Credit](#credits)
+- [Credit](#credit)
 
 ## Requirements
 
@@ -29,9 +29,9 @@ storage must be ensured for the chart to work.
 
 There are several ways to install this app onto a workload cluster.
 
-- [Using GitOps to instantiate the App](https://docs.giantswarm.io/advanced/gitops/#installing-managed-apps)
-- [Using our web interface](https://docs.giantswarm.io/ui-api/web/app-platform/#installing-an-app).
-- By creating an [App resource](https://docs.giantswarm.io/ui-api/management-api/crd/apps.application.giantswarm.io/) in the management cluster as explained in [Getting started with App Platform](https://docs.giantswarm.io/app-platform/getting-started/).
+- [Using GitOps to instantiate the App](https://docs.giantswarm.io/tutorials/continuous-deployment/apps/add-appcr/)
+- [Using our web interface](https://docs.giantswarm.io/overview/developer-portal/).
+- By creating an [App resource](https://docs.giantswarm.io/reference/platform-api/crd/apps.application.giantswarm.io/) in the management cluster as explained in [Getting started with App Platform](https://docs.giantswarm.io/getting-started/install-an-application/).
 
 ## Upgrading
 
@@ -139,7 +139,7 @@ aws --profile="$AWS_PROFILE" iam create-policy --policy-name "$TEMPO_POLICY" --p
 
 #### Prepare AWS IAM role
 
-Giant Swarm uses IRSA (Iam Roles for Service Accounts) to allow pods to access S3 buckets' resources. For more details concerning IRSA, you can refer to the [official documentation](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html) as well as to the [giant swarm one](https://docs.giantswarm.io/advanced/iam-roles-for-service-accounts).
+Giant Swarm uses IRSA (Iam Roles for Service Accounts) to allow pods to access S3 buckets' resources. For more details concerning IRSA, you can refer to the [official documentation](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html) as well as to the [giant swarm one](https://docs.giantswarm.io/tutorials/access-management/iam-roles-for-service-accounts/).
 
 This means that the role's `Trust Relationship` will be different that the one used for KIAM (cf above) :
 ```bash
