@@ -1,9 +1,9 @@
 dependencies:
 - name: tempo-distributed
   repository: https://grafana-community.github.io/helm-charts
-  version: 2.26.2
+  version: 4.7.0
 - name: tempo-vulture
   repository: https://grafana-community.github.io/helm-charts
   version: 0.14.1
-digest: sha256:efa26f88ce0cc77bd0be0ec4e755c6793195ce4da3da2aba04304f65f24cc2cb
-generated: "2026-10-23T09:48:46.811491548Z"
+digest: sha256:7f08610b3303898978580d6ac4234fe1e163c130c911c52704ef5bad6eca043d
+generated: "2026-12-31T19:47:51.214116065Z"
